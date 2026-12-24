@@ -47,3 +47,10 @@ What do want to be: helped? hugged? or heard?
 Determine topics, how the discussion will unfold
 
 Often occurs at a start of conversation
+
+Easy to get frustrated if it didn't happen - talking about different things, monologues vs dialog etc
+
+## Every conversation is a negotiation
+
+TBD
+
