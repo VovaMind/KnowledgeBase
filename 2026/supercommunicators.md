@@ -29,4 +29,21 @@ Recognizing what kind of conversation and matching it
 
 ## 4 rules for a meaningful conversation
 
-TBD
+*  Pay attention to what kind of conversation is occuring
+*  Share your goals, and ask what others are seeking
+*  Ask about others' feelings, and share your own
+*  Explore if identities are important to this discussion
+
+Notice:
+
+*  Are others seem emotional, practical, or focused on social topics?
+*  Have people said their goal for this conversation? Have you?
+*  Ask others: what do you want to talk about?
+
+What do want to be: helped? hugged? or heard?
+
+## What's this really about?
+
+Determine topics, how the discussion will unfold
+
+Often occurs at a start of conversation
