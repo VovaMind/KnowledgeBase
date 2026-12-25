@@ -52,5 +52,57 @@ Easy to get frustrated if it didn't happen - talking about different things, mon
 
 ## Every conversation is a negotiation
 
-TBD
+What everyone wants from the conversation?
 
+What are the rules for how we will speak, listen, and make decisions together.
+
+Recognize that it's a negotiation.
+
+How will we make choices together?
+
+Two types of logic:
+
+*  Logic of costs and benefits.
+*  Logic of similarities.
+
+Is it a practical discussion? -> Lean into data and reasoning.
+
+Is it an empathetic discussion? -> Lean into stories and comparison.
+
+## Asking questions and noticing clues
+
+Share your goals and ask what others are seeking.
+
+Preparation for a conversation:
+
+*  What are two topics you might discuss?
+*  What is other thing you hope to say?
+*  What is one question you will ask?
+
+A more robust version:
+
+*  What are two topics you **most want** to discuss?
+*  What is one thing you hope to say **that shows what you want to talk about**?
+*  What is one question you will ask **that reveals what others want**?
+
+Open-ended questions: great starting point. Examples:
+
+*  Asking about someone's beliefs or values.
+*  Asking someone to make a judgement.
+*  Asking about someone's exeriences.
+
+Clues:
+
+*  Leaning forward / make eye contact / smile / backchannel / interrupt?
+*  Do they become quiet, their expression passive, their eyes fixes somewhere besides your face? Do they seem overly contemplative? Do they take in your comments without adding thoughts of their own?
+
+More clues:
+
+*  Someone told a story / joke -> logic of similarities.
+*  Talking about plans/decisions/evaluating options -> logic of costs and benefits.
+*  Listen for attempts to change the topic.
+*  Experiment.
+
+## "How do we feel?" conversation
+
+TBD
