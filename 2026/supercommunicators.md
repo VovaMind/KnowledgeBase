@@ -105,4 +105,18 @@ More clues:
 
 ## "How do we feel?" conversation
 
-TBD
+Essential to the connection
+
+Listening is essential
+
+Listen for vulnerabilities, what is unsaid 
+
+We must show that we are listening
+
+Conversations are shaped by emotions - and they help us connect
+
+## Listening cure
+
+Shallows / small talk vs going deeper and connecting
+
+TDD
