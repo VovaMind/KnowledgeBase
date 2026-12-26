@@ -143,4 +143,32 @@ We all want to have meaningful conversations
 
 ## How do you hear emotions no one says aloud?
 
+Nonlinguistic emotional expressions
+
+Body language, vocal inflections, glances and grimaces, sighs and laughs.
+
+Emotional intelligence: being aware of their own feelings and those of others; being open to both negative and positive aspect of internal experience; being able to label them and appropriately communicate
+
+NASA story: people who could control their feelings, sensitive to others' emotions, could connect with colleagues even when tensions were running high
+
+Laughing at what's not funny
+
+Mutual playfulness, in-group feeling and positive emotional tome - not comedy - mark the social setting of most naturally occurring laughter
+
+We laugh - showing that we want to connect
+
+Laughing is contagious, matching principle
+
+Matching at the two key levels: mood (positive or negative), energy (low or high)
+
+We can match quickly checking these two levels
+
+Emotional intelligence - we show that we heard/recognized their emotions
+
+Interview: interviewer changed moods and validated whether another person was matching it
+
+Emotions vs how to express them
+
+## Connecting amid conflict
+
 TBD
