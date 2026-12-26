@@ -119,4 +119,28 @@ Conversations are shaped by emotions - and they help us connect
 
 Shallows / small talk vs going deeper and connecting
 
-TDD
+36 questions that lead to love / fast friend procedure - deep questions is the trick
+
+Deep questions - opportunity to connect
+
+Vulnerability angle - being vulnerable helps others to open
+
+Cycle: vulnerability -(triggers)-> emotional contagion -(elicits)-> connection -(prompts)-> asking questions -(creates)-> vulnerability ...
+
+Matching principle
+
+Emotional connection is triggered by asking deep questions and reciprocating vulnerability
+
+Questions about facts are often conversational dead-ends -> they don't draw our values or experiences
+
+Slightly recast of factual questions actually works well, e.g. "What do you like about X?", "What is your favorite part of Y?" - invites to share their preferences, beliefs, values, meaningful experiences
+
+Follow-up questions are powerful - signal that you are listening, you want to know more
+
+Ask someone how they feel about something, follow-up with a question that reveal how you feel
+
+We all want to have meaningful conversations
+
+## How do you hear emotions no one says aloud?
+
+TBD
