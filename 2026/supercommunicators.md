@@ -171,4 +171,28 @@ Emotions vs how to express them
 
 ## Connecting amid conflict
 
+Key problem in conflicts - people don't understand why they are fighting in the first place
+
+Deeper topics / emotional issues - inflaming the dispute
+
+In a conflict: we learn why we are fighting by discussing emotions
+
+If you don't at least talk about your emotions - you'll just keep having the same argument over and over
+
+In a conflict: we draw out emotions by proving we are listening
+
+Looping for understanding: ask questions -> summarize what you heard -> ask if you got it right -> ... (repeat until everyone agrees we understand).
+
+Asserting control: control over someone else -> no go; control over yourself 
+
+In a conflict: everyone craves control, but trying to control someone is destructive
+
+In a conflict: focus on controlling:
+
+1.  Yourself
+2.  Your environment
+3.  The conflict's boundaries
+
+## Emotional conversations in life and online
+
 TBD
