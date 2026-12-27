@@ -195,4 +195,26 @@ In a conflict: focus on controlling:
 
 ## Emotional conversations in life and online
 
+Ask about others' feelings, and share your own
+
+Ask a deep question:
+
+1.  Question about values, beliefs, judgements, or experiences - not just facts
+2.  A deep question asks people to talk about how they feel
+3.  Asking a deep question should feel like sharing
+
+Pay attention to nonlinguistic emotional expressions
+
+Matching at the mood/energy level
+
+Conflict pointers:
+
+*  First, acknowledge understanding
+*  Second, find specific points of agreement
+*  Finally, temper your claims
+
+Online makes things tricky
+
+## Social identities shape our worlds
+
 TBD
