@@ -217,4 +217,25 @@ Online makes things tricky
 
 ## Social identities shape our worlds
 
+We all possess social identities that shape how we speak and hear
+
+*  How to address stereotypes inside our heads.
+*  We need to have a conversation where others feel respected and everyone sees one another as a member of a common tribe.
+
+Stereotype threat -  we are aware about stereotypes about us and it affect the performance negatively.
+
+One has multiple identities. Layers of identities.
+
+Self-concept map (me in the center, identities and sub-identities form a mind map) - few nodes doesn't help, many nodes help -> big picture helps to step away from a problematic self-belief.
+
+Problems come when we stuck a single identity during a conversation - it's important to remember that we have multiple identities. Find an identity that we share.
+
+How to talk about who we are:
+
+*  Draw out multiple identities.
+*  Put everyone on equal footing.
+*  Create new groups by building an existing identities.
+
+## How do we make the hardest conversations safer?
+
 TBD
