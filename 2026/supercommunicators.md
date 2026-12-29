@@ -238,4 +238,34 @@ How to talk about who we are:
 
 ## How do we make the hardest conversations safer?
 
-TBD
+Who are we discussions are sensitive
+
+Identity threat - their self-identity was attacked; is someone says you don't belong / put you in a group you don't appreciate - this triggers discomfort
+
+Telling someone they belong to a group they abhor/don't like -(triggers)-> identity threat -(causes)-> defensiveness -(prompts)-> counter-attacks -(which take the form of)-> ...
+
+Nudging participants to think how a conversation will unfold - it might make identity threats a bit less threatening
+
+Some questions to ask yourself before a conversation begins:
+
+*  How do you hope things will unfold?
+*  How will this conversation start?
+*  What obstacles might emerge?
+*  When those obstacles appear, what is your plan to overcome them?
+*  Finally, what are the benefits of this dialogue?
+
+Some guidelines for hard conversations:
+
+*  Start a conversation by talking about guidelines.
+*  Acknowledge discomfort.
+*  We will make mistakes.
+*  The goal is to share your experiences and perspectives.
+*  No blaming, shaming, or attacks.
+*  Speak about your own views and experiences.
+*  Confidentiality is important.
+*  Respect is essential.
+*  Sometimes we need to pause.
+
+Explore if identities are important to this discussions.
+
+
